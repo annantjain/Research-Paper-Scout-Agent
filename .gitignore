@@ -1,0 +1,11 @@
+.venv
+
+.env
+
+Downloads/
+
+__pycache__
+*/__pycache__
+
+#
+mynotes.txt
